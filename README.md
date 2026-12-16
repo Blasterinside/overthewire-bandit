@@ -17,6 +17,7 @@ Personal documentation of my progress through the **OverTheWire: Bandit** wargam
 | Level 08 → 09 | Sorting & unique lines (`sort`, `uniq -u`) | [level-08.md](levels/level-08.md) |
 | Level 09 → 10 | Printable strings in binary files (`strings`) | [level-09.md](levels/level-09.md) |
 | Level 10 → 11 | Base64 decoding (`base64 -d`) | [level-10.md](levels/level-10.md) |
+| Level 11 → 12 | ROT13 decoding (`tr`) | [level-11.md](levels/level-11.md) |
 
 ## Disclaimer
 All level passwords have been redacted in accordance with OverTheWire rules and security best practices.
