@@ -1,33 +1,20 @@
-# OverTheWire Bandit — Linux & Cybersecurity Fundamentals
+# OverTheWire: Bandit — Write-ups
 
-## About This Project
-
-This repository documents my hands-on learning journey through the OverTheWire Bandit wargame.
-
-As part of my transition into cybersecurity, I am developing practical skills in Linux administration, command-line tools, and security fundamentals.
-
-## Learning Objectives
-
-- Linux filesystem navigation
-- SSH remote access and authentication
-- File inspection and identification
-- Linux commands and shell wildcards
-- File permissions and ownership
-- Problem-solving and troubleshooting
-
-## Tools & Environment
-
-- macOS Terminal
-- Linux
-- SSH
-- OverTheWire Bandit
+Personal documentation of my progress through the **OverTheWire: Bandit** wargame as part of my Linux and cybersecurity training.
 
 ## Progress
 
-Currently working through the Bandit challenges.
+| Level | Key Concepts | Write-up |
+| :--- | :--- | :--- |
+| Level 00 → 01 | SSH connection, `ls`, `cat` | [level-00.md](levels/level-00.md) |
+| Level 01 → 02 | Dashed filename (`-`) | [level-01.md](levels/level-01.md) |
+| Level 02 → 03 | Spaces in filenames | [level-02.md](levels/level-02.md) |
+| Level 03 → 04 | Hidden files (`ls -la`) | [level-03.md](levels/level-03.md) |
+| Level 04 → 05 | File type identification (`file`) | [level-04.md](levels/level-04.md) |
+| Level 05 → 06 | Search by size & permissions (`find`) | [level-05.md](levels/level-05.md) |
+| Level 06 → 07 | Search by owner/group (`2>/dev/null`) | [level-06.md](levels/level-06.md) |
+| Level 07 → 08 | Pattern filtering (`grep`) | [level-07.md](levels/level-07.md) |
+| Level 08 → 09 | Sorting & unique lines (`sort`, `uniq -u`) | [level-08.md](levels/level-08.md) |
 
-This repository will be updated progressively with personal technical notes, explanations, and lessons learned.
-
-## Documentation Policy
-
-This repository contains original learning notes and explanations. No passwords, flags, or copyrighted training materials will be published.
+## Disclaimer
+All level passwords have been redacted in accordance with OverTheWire rules and security best practices.
