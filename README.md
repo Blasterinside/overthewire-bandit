@@ -15,6 +15,7 @@ Personal documentation of my progress through the **OverTheWire: Bandit** wargam
 | Level 06 → 07 | Search by owner/group (`2>/dev/null`) | [level-06.md](levels/level-06.md) |
 | Level 07 → 08 | Pattern filtering (`grep`) | [level-07.md](levels/level-07.md) |
 | Level 08 → 09 | Sorting & unique lines (`sort`, `uniq -u`) | [level-08.md](levels/level-08.md) |
+| Level 09 → 10 | Printable strings in binary files (`strings`) | [level-09.md](levels/level-09.md) |
 
 ## Disclaimer
 All level passwords have been redacted in accordance with OverTheWire rules and security best practices.
