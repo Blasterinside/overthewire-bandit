@@ -18,6 +18,6 @@ Personal documentation of my progress through the **OverTheWire: Bandit** wargam
 | Level 09 → 10 | Printable strings in binary files (`strings`) | [level-09.md](levels/level-09.md) |
 | Level 10 → 11 | Base64 decoding (`base64 -d`) | [level-10.md](levels/level-10.md) |
 | Level 11 → 12 | ROT13 decoding (`tr`) | [level-11.md](levels/level-11.md) |
-
+| Level 12 → 13 | Hexdump & nested decompression (`xxd`, `file`, `gzip`, `bzip2`, `tar`) | [level12-13.md](levels/level12-13.md) |
 ## Disclaimer
 All level passwords have been redacted in accordance with OverTheWire rules and security best practices.
